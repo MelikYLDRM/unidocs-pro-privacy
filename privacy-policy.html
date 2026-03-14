@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniDocs Pro - Gizlilik Politikası</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #1a73e8, #0d47a1);
+            border-radius: 16px;
+            color: white;
+        }
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        h2 {
+            font-size: 20px;
+            color: #1a73e8;
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e8eaed;
+        }
+        h3 {
+            font-size: 16px;
+            color: #444;
+            margin: 16px 0 8px 0;
+        }
+        p {
+            margin-bottom: 12px;
+            color: #555;
+        }
+        ul {
+            margin: 8px 0 16px 24px;
+            color: #555;
+        }
+        ul li {
+            margin-bottom: 6px;
+        }
+        .highlight {
+            background-color: #e8f0fe;
+            border-left: 4px solid #1a73e8;
+            padding: 12px 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+        .highlight p {
+            margin-bottom: 0;
+            color: #1a73e8;
+            font-weight: 500;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+        table th, table td {
+            padding: 10px 14px;
+            text-align: left;
+            border-bottom: 1px solid #e8eaed;
+        }
+        table th {
+            background-color: #f1f3f4;
+            font-weight: 600;
+            color: #333;
+        }
+        .footer {
+            text-align: center;
+            padding: 24px;
+            color: #999;
+            font-size: 13px;
+        }
+        .lang-switcher {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .lang-switcher a {
+            display: inline-block;
+            padding: 6px 14px;
+            margin: 4px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 13px;
+            color: #1a73e8;
+            border: 1px solid #1a73e8;
+            transition: all 0.2s;
+        }
+        .lang-switcher a:hover, .lang-switcher a.active {
+            background-color: #1a73e8;
+            color: white;
+        }
+        .section-tr, .section-en { display: none; }
+        .section-tr.active, .section-en.active { display: block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-switcher">
+            <a href="#" onclick="switchLang('tr')" id="btn-tr" class="active">🇹🇷 Türkçe</a>
+            <a href="#" onclick="switchLang('en')" id="btn-en">🇬🇧 English</a>
+        </div>
+
+        <!-- ==================== TÜRKÇE ==================== -->
+        <div class="section-tr active" id="content-tr">
+            <div class="header">
+                <h1>🔒 UniDocs Pro — Gizlilik Politikası</h1>
+                <p>Son güncelleme: 14 Mart 2026</p>
+            </div>
+
+            <div class="card">
+                <h2>1. Giriş</h2>
+                <p>UniDocs Pro ("Uygulama"), Melik Yıldırım ("Geliştirici", "biz") tarafından geliştirilmiş bir doküman yönetimi uygulamasıdır. Bu gizlilik politikası, Uygulamamızı kullandığınızda bilgilerinizin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar.</p>
+                <div class="highlight">
+                    <p>UniDocs Pro, gizliliğinize saygı gösterir. Tüm dokümanlarınız ve notlarınız yalnızca cihazınızda saklanır ve hiçbir sunucuya gönderilmez.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>2. Topladığımız Bilgiler</h2>
+                <h3>2.1. Cihazda Yerel Olarak Saklanan Veriler</h3>
+                <p>Aşağıdaki veriler yalnızca cihazınızda saklanır ve bizimle paylaşılmaz:</p>
+                <ul>
+                    <li><strong>Notlar:</strong> Oluşturduğunuz metin ve sesli notlar cihazınızın yerel depolama alanında (SharedPreferences) saklanır.</li>
+                    <li><strong>Son Okunan Dokümanlar:</strong> Son eriştiğiniz dokümanların listesi, hızlı erişim için cihazınızda yerel olarak tutulur.</li>
+                    <li><strong>Uygulama Ayarları:</strong> Tema tercihi ve dil seçimi gibi ayarlarınız cihazınızda saklanır.</li>
+                    <li><strong>Hata Günlükleri:</strong> Uygulama çökmesi durumunda hata bilgileri, sorun giderme amacıyla cihazınızda yerel olarak kaydedilir.</li>
+                </ul>
+
+                <h3>2.2. Üçüncü Taraf Hizmetleri Tarafından İşlenen Veriler</h3>
+                <ul>
+                    <li><strong>Google ML Kit (OCR & Doküman Tarama):</strong> Metin tanıma ve doküman tarama işlemleri için Google ML Kit kullanılır. Tarama sırasında kamera görüntüleri cihaz üzerinde işlenir. Google'ın veri politikası için <a href="https://policies.google.com/privacy" target="_blank">Google Gizlilik Politikası</a>'na bakın.</li>
+                    <li><strong>Google Konuşma Tanıma:</strong> Sesli not özelliği, sesinizi metne dönüştürmek için cihazınızın yerleşik konuşma tanıma hizmetini kullanır.</li>
+                    <li><strong>Huawei HMS Scan Kit:</strong> Huawei cihazlarda alternatif tarama özelliği için kullanılır. Huawei'nin veri politikası için <a href="https://consumer.huawei.com/en/privacy/" target="_blank">Huawei Gizlilik Politikası</a>'na bakın.</li>
+                </ul>
+
+                <h3>2.3. Toplamadığımız Veriler</h3>
+                <div class="highlight">
+                    <p>Kişisel bilgi, konum verisi, reklam tanımlayıcısı, analitik verisi veya kullanım istatistiği toplamıyoruz.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>3. Uygulama İzinleri</h2>
+                <p>UniDocs Pro aşağıdaki cihaz izinlerini kullanır:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>İzin</th>
+                            <th>Amaç</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Depolama / Dosya Erişimi</strong></td>
+                            <td>Dokümanlarınızı (PDF, Word, Excel, PowerPoint, EPUB, metin, resim) okumak, görüntülemek ve yönetmek için gereklidir.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Kamera</strong></td>
+                            <td>Doküman tarama özelliği için kullanılır. Kamera erişimi isteğe bağlıdır.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Mikrofon</strong></td>
+                            <td>Sesli not oluşturma ve konuşmayı metne dönüştürme özelliği için kullanılır.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>İnternet</strong></td>
+                            <td>Konuşma tanıma hizmeti ve ML Kit model güncellemeleri için kullanılır.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ağ Durumu</strong></td>
+                            <td>İnternet bağlantısı durumunu kontrol etmek için kullanılır.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card">
+                <h2>4. Veri Güvenliği</h2>
+                <p>Verilerinizin güvenliğini sağlamak için aşağıdaki önlemleri alıyoruz:</p>
+                <ul>
+                    <li>Tüm dokümanlar ve notlar yalnızca cihazınızın yerel depolama alanında saklanır.</li>
+                    <li>Hiçbir kullanıcı verisi harici sunuculara gönderilmez veya bulut ortamında depolanmaz.</li>
+                    <li>Uygulama, kullanıcı hesabı veya oturum açma gerektirmez.</li>
+                    <li>Dosya paylaşımı yalnızca Android'in yerleşik paylaşım mekanizması (FileProvider) aracılığıyla, kullanıcının açık izniyle gerçekleşir.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>5. Çocukların Gizliliği</h2>
+                <p>UniDocs Pro, 13 yaşın altındaki çocuklara yönelik bir uygulama değildir. Bilerek 13 yaşın altındaki çocuklardan kişisel bilgi toplamıyoruz. Ebeveyn veya vasiyseniz ve çocuğunuzun bize kişisel bilgi sağladığını düşünüyorsanız, lütfen bizimle iletişime geçin.</p>
+            </div>
+
+            <div class="card">
+                <h2>6. Üçüncü Taraf Bağlantıları</h2>
+                <p>Uygulama, üçüncü taraf web sitelerine veya hizmetlere bağlantı içerebilir. Bu üçüncü taraf sitelerin gizlilik uygulamalarından sorumlu değiliz. Bu sitelerin gizlilik politikalarını incelemenizi öneririz.</p>
+            </div>
+
+            <div class="card">
+                <h2>7. Bu Politikadaki Değişiklikler</h2>
+                <p>Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Değişiklikler bu sayfada yayınlanacak ve "Son güncelleme" tarihi revize edilecektir. Önemli değişiklikler olması durumunda uygulama içi bildirim ile kullanıcıları bilgilendireceğiz.</p>
+            </div>
+
+            <div class="card">
+                <h2>8. İletişim</h2>
+                <p>Bu gizlilik politikası hakkında sorularınız veya endişeleriniz varsa, lütfen bizimle iletişime geçin:</p>
+                <ul>
+                    <li><strong>Geliştirici:</strong> Melik Yıldırım</li>
+                    <li><strong>E-posta:</strong> <a href="mailto:melikyildirim.dev@gmail.com">melikyildirim.dev@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ==================== ENGLISH ==================== -->
+        <div class="section-en" id="content-en">
+            <div class="header">
+                <h1>🔒 UniDocs Pro — Privacy Policy</h1>
+                <p>Last updated: March 14, 2026</p>
+            </div>
+
+            <div class="card">
+                <h2>1. Introduction</h2>
+                <p>UniDocs Pro ("App") is a document management application developed by Melik Yıldırım ("Developer", "we"). This privacy policy explains how your information is collected, used, and protected when you use our App.</p>
+                <div class="highlight">
+                    <p>UniDocs Pro respects your privacy. All your documents and notes are stored only on your device and are never sent to any server.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>2. Information We Collect</h2>
+                <h3>2.1. Data Stored Locally on Your Device</h3>
+                <p>The following data is stored only on your device and is not shared with us:</p>
+                <ul>
+                    <li><strong>Notes:</strong> Text and voice notes you create are stored in your device's local storage (SharedPreferences).</li>
+                    <li><strong>Recently Opened Documents:</strong> A list of recently accessed documents is kept locally on your device for quick access.</li>
+                    <li><strong>App Settings:</strong> Your preferences such as theme and language selection are stored on your device.</li>
+                    <li><strong>Crash Logs:</strong> In case of an app crash, error information is saved locally on your device for troubleshooting purposes.</li>
+                </ul>
+
+                <h3>2.2. Data Processed by Third-Party Services</h3>
+                <ul>
+                    <li><strong>Google ML Kit (OCR & Document Scanning):</strong> Google ML Kit is used for text recognition and document scanning. Camera images are processed on-device during scanning. See <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a> for Google's data practices.</li>
+                    <li><strong>Google Speech Recognition:</strong> The voice note feature uses your device's built-in speech recognition service to convert speech to text.</li>
+                    <li><strong>Huawei HMS Scan Kit:</strong> Used as an alternative scanning feature on Huawei devices. See <a href="https://consumer.huawei.com/en/privacy/" target="_blank">Huawei Privacy Policy</a> for Huawei's data practices.</li>
+                </ul>
+
+                <h3>2.3. Data We Do NOT Collect</h3>
+                <div class="highlight">
+                    <p>We do not collect personal information, location data, advertising identifiers, analytics data, or usage statistics.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>3. App Permissions</h2>
+                <p>UniDocs Pro uses the following device permissions:</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Permission</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Storage / File Access</strong></td>
+                            <td>Required to read, view, and manage your documents (PDF, Word, Excel, PowerPoint, EPUB, text, images).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Camera</strong></td>
+                            <td>Used for document scanning feature. Camera access is optional.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Microphone</strong></td>
+                            <td>Used for voice note creation and speech-to-text feature.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Internet</strong></td>
+                            <td>Used for speech recognition service and ML Kit model updates.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Network State</strong></td>
+                            <td>Used to check internet connectivity status.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card">
+                <h2>4. Data Security</h2>
+                <p>We take the following measures to ensure the security of your data:</p>
+                <ul>
+                    <li>All documents and notes are stored only in your device's local storage.</li>
+                    <li>No user data is sent to external servers or stored in the cloud.</li>
+                    <li>The app does not require a user account or login.</li>
+                    <li>File sharing is done only through Android's built-in sharing mechanism (FileProvider), with the user's explicit consent.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>5. Children's Privacy</h2>
+                <p>UniDocs Pro is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.</p>
+            </div>
+
+            <div class="card">
+                <h2>6. Third-Party Links</h2>
+                <p>The App may contain links to third-party websites or services. We are not responsible for the privacy practices of these third-party sites. We encourage you to review the privacy policies of these sites.</p>
+            </div>
+
+            <div class="card">
+                <h2>7. Changes to This Policy</h2>
+                <p>We may update this privacy policy from time to time. Changes will be posted on this page and the "Last updated" date will be revised. We will notify users via in-app notification in case of significant changes.</p>
+            </div>
+
+            <div class="card">
+                <h2>8. Contact Us</h2>
+                <p>If you have questions or concerns about this privacy policy, please contact us:</p>
+                <ul>
+                    <li><strong>Developer:</strong> Melik Yıldırım</li>
+                    <li><strong>Email:</strong> <a href="mailto:melikyildirim.dev@gmail.com">melikyildirim.dev@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Melik Yıldırım — UniDocs Pro. Tüm hakları saklıdır.</p>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.getElementById('content-tr').classList.remove('active');
+            document.getElementById('content-en').classList.remove('active');
+            document.getElementById('btn-tr').classList.remove('active');
+            document.getElementById('btn-en').classList.remove('active');
+
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
+
