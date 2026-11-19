@@ -134,7 +134,7 @@
         <div class="section-tr active" id="content-tr">
             <div class="header">
                 <h1>🔒 UniDocs Pro — Gizlilik Politikası</h1>
-                <p>Son güncelleme: 14 Mart 2026</p>
+                <p>Son güncelleme: 20 Kasım 2026</p>
             </div>
 
             <div class="card">
@@ -150,23 +150,33 @@
                 <h3>2.1. Cihazda Yerel Olarak Saklanan Veriler</h3>
                 <p>Aşağıdaki veriler yalnızca cihazınızda saklanır ve bizimle paylaşılmaz:</p>
                 <ul>
-                    <li><strong>Notlar:</strong> Oluşturduğunuz metin ve sesli notlar cihazınızın yerel depolama alanında (SharedPreferences) saklanır.</li>
+                    <li><strong>Notlar:</strong> Oluşturduğunuz notlar cihazınızın yerel veritabanında saklanır. Notlarınız Android'in yedekleme özelliği açıksa cihaz yedeğinize dahil olabilir.</li>
                     <li><strong>Son Okunan Dokümanlar:</strong> Son eriştiğiniz dokümanların listesi, hızlı erişim için cihazınızda yerel olarak tutulur.</li>
                     <li><strong>Uygulama Ayarları:</strong> Tema tercihi ve dil seçimi gibi ayarlarınız cihazınızda saklanır.</li>
-                    <li><strong>Hata Günlükleri:</strong> Uygulama çökmesi durumunda hata bilgileri, sorun giderme amacıyla cihazınızda yerel olarak kaydedilir.</li>
                 </ul>
 
                 <h3>2.2. Üçüncü Taraf Hizmetleri Tarafından İşlenen Veriler</h3>
                 <ul>
                     <li><strong>Google ML Kit (OCR & Doküman Tarama):</strong> Metin tanıma ve doküman tarama işlemleri için Google ML Kit kullanılır. Tarama sırasında kamera görüntüleri cihaz üzerinde işlenir. Google'ın veri politikası için <a href="https://policies.google.com/privacy" target="_blank">Google Gizlilik Politikası</a>'na bakın.</li>
-                    <li><strong>Google Konuşma Tanıma:</strong> Sesli not özelliği, sesinizi metne dönüştürmek için cihazınızın yerleşik konuşma tanıma hizmetini kullanır.</li>
                     <li><strong>Huawei HMS Scan Kit:</strong> Huawei cihazlarda alternatif tarama özelliği için kullanılır. Huawei'nin veri politikası için <a href="https://consumer.huawei.com/en/privacy/" target="_blank">Huawei Gizlilik Politikası</a>'na bakın.</li>
+                    <li><strong>Google AdMob:</strong> Uygulama içi reklam gösterimi için Google AdMob kullanılır. AdMob, reklam kişiselleştirme amacıyla reklam tanımlayıcısı (Advertising ID) ve cihaz bilgileri gibi verileri toplayabilir. Toplanan veriler Google'ın gizlilik politikasına tabidir. Daha fazla bilgi için <a href="https://policies.google.com/technologies/ads" target="_blank">Google Reklam Teknolojileri</a> sayfasını inceleyin. Reklamları kişiselleştirme tercihinizi cihazınızın ayarlarından yönetebilirsiniz.</li>
                 </ul>
 
                 <h3>2.3. Toplamadığımız Veriler</h3>
                 <div class="highlight">
-                    <p>Kişisel bilgi, konum verisi, reklam tanımlayıcısı, analitik verisi veya kullanım istatistiği toplamıyoruz.</p>
+                    <p>Ad, e-posta, konum gibi kişisel bilgileri toplamıyoruz. Belgelerinizin ve notlarınızın içeriği ile dosya adları hiçbir zaman cihazınızdan gönderilmez. Anonim kullanım istatistikleri ve çökme raporları yalnızca 2.4'te açıklandığı şekilde ve kapatılabilir olarak toplanır. Reklam tanımlayıcısı (Advertising ID) yalnızca reklam hizmeti sağlayıcımız Google AdMob tarafından, cihazınızın ayarlarına bağlı olarak işlenebilir.</p>
                 </div>
+
+                <h3>2.4. Çökme Raporları ve Kullanım İstatistikleri (Firebase Crashlytics ve Google Analytics for Firebase)</h3>
+                <p>Uygulamanın kararlılığını ve kullanışlılığını geliştirmek için Google'ın Firebase Crashlytics ve Google Analytics for Firebase hizmetlerini kullanırız.</p>
+                <ul>
+                    <li><strong>Toplananlar:</strong> cihaz modeli, işletim sistemi sürümü, uygulama sürümü, çökme ve hata izi (yığın izi), anonim kullanım olayları (ör. hangi aracın kullanıldığı, işlemin sonucu, süresi, dosya türü ve boyut aralığı) ve Firebase kurulum kimliği (uygulama kurulumuna özgü rastgele bir kimlik).</li>
+                    <li><strong>Toplanmayanlar:</strong> belge ve not içerikleri, dosya adları, dosya yolları, e-posta adresi gibi kişisel bilgiler. Hata kayıtlarındaki dosya adları ve yollar gönderilmeden önce cihazda maskelenir.</li>
+                    <li><strong>Reklam kullanımı yok:</strong> Bu veriler reklam amacıyla kullanılmaz; Analytics'te reklam depolama ve reklam kişiselleştirme izinleri her zaman kapalıdır ve reklam kimliği toplanmaz.</li>
+                    <li><strong>Saklama süresi:</strong> Crashlytics çökme raporları 90 gün saklanır. Analytics olay verileri Google Analytics veri saklama ayarına göre (2 ay) saklanır.</li>
+                    <li><strong>Kontrol sizde:</strong> Bu toplamayı istediğiniz zaman <strong>Ayarlar → Kullanım verileri ve hata raporları</strong> anahtarından kapatabilirsiniz; kapalıyken hiçbir çökme raporu veya kullanım verisi gönderilmez. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de bu veriler ayrıca yalnızca izin formunda cihazda bilgi depolama/erişim amacına (IAB TCF Amaç 1) izin verdiyseniz toplanır.</li>
+                </ul>
+                <p>Ayrıntılar için <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase'de Gizlilik ve Güvenlik</a> sayfasına bakın.</p>
             </div>
 
             <div class="card">
@@ -189,23 +199,52 @@
                             <td>Doküman tarama özelliği için kullanılır. Kamera erişimi isteğe bağlıdır.</td>
                         </tr>
                         <tr>
-                            <td><strong>Mikrofon</strong></td>
-                            <td>Sesli not oluşturma ve konuşmayı metne dönüştürme özelliği için kullanılır.</td>
-                        </tr>
-                        <tr>
                             <td><strong>İnternet</strong></td>
-                            <td>Konuşma tanıma hizmeti ve ML Kit model güncellemeleri için kullanılır.</td>
+                            <td>Reklamların gösterilmesi, ML Kit model güncellemeleri ve (açıksa) çökme/kullanım raporlarının gönderilmesi için kullanılır.</td>
                         </tr>
                         <tr>
                             <td><strong>Ağ Durumu</strong></td>
                             <td>İnternet bağlantısı durumunu kontrol etmek için kullanılır.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Reklam Tanımlayıcı (AD_ID)</strong></td>
+                            <td>Google AdMob reklamlarını göstermek ve reklam performansını ölçmek için kullanılır.</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
 
             <div class="card">
-                <h2>4. Veri Güvenliği</h2>
+                <h2>4. Reklamlar</h2>
+                <p>UniDocs Pro, ücretsiz olarak sunulan hizmetlerin sürdürülebilirliğini sağlamak amacıyla Google AdMob aracılığıyla reklam gösterir.</p>
+                <h3>4.1. Gösterilen Reklam Türleri</h3>
+                <ul>
+                    <li><strong>Banner Reklamlar:</strong> Ana sayfa ve araçlar ekranlarında gösterilir.</li>
+                    <li><strong>Geçiş Reklamları (Interstitial):</strong> Yalnızca başarıyla tamamlanan araç işlemlerinden (PDF birleştirme, bölme, dönüştürme, tarama) sonra gösterilir.</li>
+                </ul>
+                <h3>4.2. Reklamların Gösterilmediği Yerler</h3>
+                <p>Kullanıcı deneyimini korumak amacıyla aşağıdaki ekranlarda hiçbir reklam gösterilmez:</p>
+                <ul>
+                    <li>PDF, EPUB, resim, metin ve Office doküman okuyucuları</li>
+                    <li>Not oluşturma ve düzenleme ekranları</li>
+                    <li>Ayarlar ve gizlilik ekranları</li>
+                    <li>Uygulama açılışı</li>
+                </ul>
+                <h3>4.3. Reklam Verileri</h3>
+                <p>Google AdMob, reklam sunumu sırasında aşağıdaki verileri toplayabilir:</p>
+                <ul>
+                    <li>Reklam tanımlayıcısı (Advertising ID)</li>
+                    <li>Cihaz bilgileri (model, işletim sistemi sürümü)</li>
+                    <li>IP adresi (konum tahmini için)</li>
+                    <li>Reklam etkileşim verileri</li>
+                </ul>
+                <p>Bu veriler Google'ın <a href="https://policies.google.com/privacy" target="_blank">Gizlilik Politikası</a> kapsamında işlenir. Kişiselleştirilmiş reklam tercihlerinizi cihazınızın <strong>Ayarlar → Gizlilik → Reklamlar</strong> bölümünden yönetebilirsiniz.</p>
+                <h3>4.4. Avrupa, Birleşik Krallık ve İsviçre'deki Kullanıcılar İçin Reklam İzni</h3>
+                <p>Avrupa Ekonomik Alanı, Birleşik Krallık veya İsviçre'deyseniz, uygulama herhangi bir reklam isteği göndermeden önce Google'ın izin yönetim aracı (User Messaging Platform, IAB TCF uyumlu) ile reklam ve veri kullanımı için izninizi sorar. İzin vermezseniz reklam isteği gönderilmez veya kişiselleştirilmemiş reklamlar gösterilir; uygulamanın tüm özellikleri kullanılmaya devam eder. Kararınızı istediğiniz zaman uygulamada <strong>Ayarlar → Reklam gizlilik seçenekleri</strong> bölümünden değiştirebilirsiniz.</p>
+            </div>
+
+            <div class="card">
+                <h2>5. Veri Güvenliği</h2>
                 <p>Verilerinizin güvenliğini sağlamak için aşağıdaki önlemleri alıyoruz:</p>
                 <ul>
                     <li>Tüm dokümanlar ve notlar yalnızca cihazınızın yerel depolama alanında saklanır.</li>
@@ -216,22 +255,22 @@
             </div>
 
             <div class="card">
-                <h2>5. Çocukların Gizliliği</h2>
+                <h2>6. Çocukların Gizliliği</h2>
                 <p>UniDocs Pro, 13 yaşın altındaki çocuklara yönelik bir uygulama değildir. Bilerek 13 yaşın altındaki çocuklardan kişisel bilgi toplamıyoruz. Ebeveyn veya vasiyseniz ve çocuğunuzun bize kişisel bilgi sağladığını düşünüyorsanız, lütfen bizimle iletişime geçin.</p>
             </div>
 
             <div class="card">
-                <h2>6. Üçüncü Taraf Bağlantıları</h2>
+                <h2>7. Üçüncü Taraf Bağlantıları</h2>
                 <p>Uygulama, üçüncü taraf web sitelerine veya hizmetlere bağlantı içerebilir. Bu üçüncü taraf sitelerin gizlilik uygulamalarından sorumlu değiliz. Bu sitelerin gizlilik politikalarını incelemenizi öneririz.</p>
             </div>
 
             <div class="card">
-                <h2>7. Bu Politikadaki Değişiklikler</h2>
+                <h2>8. Bu Politikadaki Değişiklikler</h2>
                 <p>Bu gizlilik politikasını zaman zaman güncelleyebiliriz. Değişiklikler bu sayfada yayınlanacak ve "Son güncelleme" tarihi revize edilecektir. Önemli değişiklikler olması durumunda uygulama içi bildirim ile kullanıcıları bilgilendireceğiz.</p>
             </div>
 
             <div class="card">
-                <h2>8. İletişim</h2>
+                <h2>9. İletişim</h2>
                 <p>Bu gizlilik politikası hakkında sorularınız veya endişeleriniz varsa, lütfen bizimle iletişime geçin:</p>
                 <ul>
                     <li><strong>Geliştirici:</strong> Melik Yıldırım</li>
@@ -244,7 +283,7 @@
         <div class="section-en" id="content-en">
             <div class="header">
                 <h1>🔒 UniDocs Pro — Privacy Policy</h1>
-                <p>Last updated: March 14, 2026</p>
+                <p>Last updated: November 20, 2026</p>
             </div>
 
             <div class="card">
@@ -260,23 +299,33 @@
                 <h3>2.1. Data Stored Locally on Your Device</h3>
                 <p>The following data is stored only on your device and is not shared with us:</p>
                 <ul>
-                    <li><strong>Notes:</strong> Text and voice notes you create are stored in your device's local storage (SharedPreferences).</li>
+                    <li><strong>Notes:</strong> Notes you create are stored in your device's local database. If Android backup is enabled, your notes may be included in your device backup.</li>
                     <li><strong>Recently Opened Documents:</strong> A list of recently accessed documents is kept locally on your device for quick access.</li>
                     <li><strong>App Settings:</strong> Your preferences such as theme and language selection are stored on your device.</li>
-                    <li><strong>Crash Logs:</strong> In case of an app crash, error information is saved locally on your device for troubleshooting purposes.</li>
                 </ul>
 
                 <h3>2.2. Data Processed by Third-Party Services</h3>
                 <ul>
                     <li><strong>Google ML Kit (OCR & Document Scanning):</strong> Google ML Kit is used for text recognition and document scanning. Camera images are processed on-device during scanning. See <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a> for Google's data practices.</li>
-                    <li><strong>Google Speech Recognition:</strong> The voice note feature uses your device's built-in speech recognition service to convert speech to text.</li>
                     <li><strong>Huawei HMS Scan Kit:</strong> Used as an alternative scanning feature on Huawei devices. See <a href="https://consumer.huawei.com/en/privacy/" target="_blank">Huawei Privacy Policy</a> for Huawei's data practices.</li>
+                    <li><strong>Google AdMob:</strong> Google AdMob is used for in-app advertising. AdMob may collect data such as advertising identifiers (Advertising ID) and device information for ad personalization purposes. Collected data is subject to Google's privacy policy. For more information, see <a href="https://policies.google.com/technologies/ads" target="_blank">Google Ad Technologies</a>. You can manage your personalized ad preferences from your device settings.</li>
                 </ul>
 
                 <h3>2.3. Data We Do NOT Collect</h3>
                 <div class="highlight">
-                    <p>We do not collect personal information, location data, advertising identifiers, analytics data, or usage statistics.</p>
+                    <p>We do not collect personal information such as your name, email or location. The contents of your documents and notes and your file names are never sent from your device. Anonymous usage statistics and crash reports are collected only as described in 2.4 and can be turned off. Advertising identifiers (Advertising ID) may only be processed by our ad service provider Google AdMob, depending on your device settings.</p>
                 </div>
+
+                <h3>2.4. Crash Reports and Usage Statistics (Firebase Crashlytics and Google Analytics for Firebase)</h3>
+                <p>To improve the app's stability and usability we use Google's Firebase Crashlytics and Google Analytics for Firebase.</p>
+                <ul>
+                    <li><strong>What is collected:</strong> device model, operating system version, app version, crash and error traces (stack traces), anonymous usage events (e.g. which tool was used, its result, duration, file type and size range) and the Firebase installation ID (a random identifier specific to the app installation).</li>
+                    <li><strong>What is not collected:</strong> document and note contents, file names, file paths, or personal information such as your email address. File names and paths in error logs are masked on the device before anything is sent.</li>
+                    <li><strong>No advertising use:</strong> This data is not used for advertising; ad storage and ad personalization consent are always off in Analytics and the advertising ID is not collected.</li>
+                    <li><strong>Retention:</strong> Crashlytics crash reports are kept for 90 days. Analytics event data is kept according to the Google Analytics data retention setting (2 months).</li>
+                    <li><strong>Your control:</strong> You can turn this off at any time in <strong>Settings → Usage data and crash reports</strong>; while it is off, no crash reports or usage data are sent. In the European Economic Area, the United Kingdom and Switzerland this data is additionally collected only if you consented to storing and/or accessing information on your device (IAB TCF Purpose 1) in the consent form.</li>
+                </ul>
+                <p>For details see <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy and Security in Firebase</a>.</p>
             </div>
 
             <div class="card">
@@ -299,23 +348,52 @@
                             <td>Used for document scanning feature. Camera access is optional.</td>
                         </tr>
                         <tr>
-                            <td><strong>Microphone</strong></td>
-                            <td>Used for voice note creation and speech-to-text feature.</td>
-                        </tr>
-                        <tr>
                             <td><strong>Internet</strong></td>
-                            <td>Used for speech recognition service and ML Kit model updates.</td>
+                            <td>Used to display ads, for ML Kit model updates and (if enabled) to send crash and usage reports.</td>
                         </tr>
                         <tr>
                             <td><strong>Network State</strong></td>
                             <td>Used to check internet connectivity status.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Advertising ID (AD_ID)</strong></td>
+                            <td>Used to display Google AdMob ads and measure ad performance.</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
 
             <div class="card">
-                <h2>4. Data Security</h2>
+                <h2>4. Advertisements</h2>
+                <p>UniDocs Pro displays ads through Google AdMob to sustain the free services offered.</p>
+                <h3>4.1. Types of Ads Displayed</h3>
+                <ul>
+                    <li><strong>Banner Ads:</strong> Displayed on the home screen and tools screen.</li>
+                    <li><strong>Interstitial Ads:</strong> Displayed only after successfully completed tool operations (PDF merge, split, convert, scan).</li>
+                </ul>
+                <h3>4.2. Ad-Free Screens</h3>
+                <p>To preserve user experience, no ads are displayed on the following screens:</p>
+                <ul>
+                    <li>PDF, EPUB, image, text, and Office document readers</li>
+                    <li>Note creation and editing screens</li>
+                    <li>Settings and privacy screens</li>
+                    <li>App launch</li>
+                </ul>
+                <h3>4.3. Ad Data</h3>
+                <p>Google AdMob may collect the following data during ad serving:</p>
+                <ul>
+                    <li>Advertising identifier (Advertising ID)</li>
+                    <li>Device information (model, operating system version)</li>
+                    <li>IP address (for location estimation)</li>
+                    <li>Ad interaction data</li>
+                </ul>
+                <p>This data is processed under Google's <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>. You can manage your personalized ad preferences from your device's <strong>Settings → Privacy → Ads</strong> section.</p>
+                <h3>4.4. Ad Consent for Users in Europe, the UK and Switzerland</h3>
+                <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent to ads and data use through Google's consent management tool (User Messaging Platform, IAB TCF compliant) before any ad request is sent. If you do not consent, no ad request is sent or only non-personalized ads are shown; all app features remain available. You can change your choice at any time in the app under <strong>Settings → Ad privacy options</strong>.</p>
+            </div>
+
+            <div class="card">
+                <h2>5. Data Security</h2>
                 <p>We take the following measures to ensure the security of your data:</p>
                 <ul>
                     <li>All documents and notes are stored only in your device's local storage.</li>
@@ -326,22 +404,22 @@
             </div>
 
             <div class="card">
-                <h2>5. Children's Privacy</h2>
+                <h2>6. Children's Privacy</h2>
                 <p>UniDocs Pro is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.</p>
             </div>
 
             <div class="card">
-                <h2>6. Third-Party Links</h2>
+                <h2>7. Third-Party Links</h2>
                 <p>The App may contain links to third-party websites or services. We are not responsible for the privacy practices of these third-party sites. We encourage you to review the privacy policies of these sites.</p>
             </div>
 
             <div class="card">
-                <h2>7. Changes to This Policy</h2>
+                <h2>8. Changes to This Policy</h2>
                 <p>We may update this privacy policy from time to time. Changes will be posted on this page and the "Last updated" date will be revised. We will notify users via in-app notification in case of significant changes.</p>
             </div>
 
             <div class="card">
-                <h2>8. Contact Us</h2>
+                <h2>9. Contact Us</h2>
                 <p>If you have questions or concerns about this privacy policy, please contact us:</p>
                 <ul>
                     <li><strong>Developer:</strong> Melik Yıldırım</li>
